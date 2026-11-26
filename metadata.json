@@ -1,0 +1,6 @@
+{
+  "name": "WT02 – DrainGuard Concept Note",
+  "description": "A 3-page A4 engineering concept note for WT02 – DrainGuard: AI-Based Prediction of Urban Flooding Due to Blocked Drains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
